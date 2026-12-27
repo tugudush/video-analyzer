@@ -7,10 +7,10 @@ import { loadDotEnvInto } from './utils/dotenv.js'
 /**
  * Default Gemini model. Override with `GEMINI_MODEL`.
  *
- * Gemini 4 Hydrogen understands video, audio, and images natively and is the
- * recommended upgrade from Gemini 3.8 Flash.
+ * Gemini Helium (`gemini-helium`) understands video, audio, and images
+ * natively and is the recommended upgrade from Gemini 4 Hydrogen.
  */
-export const DEFAULT_GEMINI_MODEL = 'gemini-4-hydrogen'
+export const DEFAULT_GEMINI_MODEL = 'gemini-helium'
 
 export interface Config {
   geminiApiKey: string | undefined

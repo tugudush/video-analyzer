@@ -13,12 +13,12 @@ describe('parseDotEnv', () => {
       'export GEMINI_API_KEY=abc',
       '   ',
       '   # indented comment',
-      'GEMINI_MODEL=gemini-4-hydrogen',
+      'GEMINI_MODEL=gemini-helium',
     ].join('\n')
 
     expect(parseDotEnv(source)).toEqual({
       GEMINI_API_KEY: 'abc',
-      GEMINI_MODEL: 'gemini-4-hydrogen',
+      GEMINI_MODEL: 'gemini-helium',
     })
   })
 

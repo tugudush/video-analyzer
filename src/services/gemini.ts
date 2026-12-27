@@ -55,9 +55,9 @@ export interface GeminiApi {
 }
 
 function supportsSamplingTemperature(model: string): boolean {
-  // Gemini 4 models fix temperature at 1.0 and Google's migration guide
-  // recommends omitting sampling parameters from requests.
-  return !/^(?:models\/)?gemini-4(?:$|-)/i.test(model.trim())
+  // Gemini 4 models and Gemini Helium fix temperature at 1.0 and Google's
+  // migration guide recommends omitting sampling parameters from requests.
+  return !/^(?:models\/)?gemini-(?:4|helium)(?:$|-)/i.test(model.trim())
 }
 
 /**
